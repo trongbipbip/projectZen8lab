@@ -1,0 +1,43 @@
+ ⨯ ./app/globals.css
+Module not found: Can't resolve 'F:\test\projectZen8lab\fe\app\globals.css'
+
+https://nextjs.org/docs/messages/module-not-found
+ ⨯ Error: Could not find the module "F:\test\projectZen8lab\fe\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '2656501033'
+}
+ ⨯ Error: Could not find the module "F:\test\projectZen8lab\fe\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '2603408813'
+}
+ ⨯ Error: Could not find the module "F:\test\projectZen8lab\fe\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '2603408813'
+}
+ ⨯ Error: Could not find the module "F:\test\projectZen8lab\fe\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '2603408813'
+}
+ ⨯ Error: Could not find the module "F:\test\projectZen8lab\fe\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '2656501033'
+}
+ ⨯ Error: Could not find the module "F:\test\projectZen8lab\fe\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '2656501033'
+}
+ ⨯ [TypeError: __webpack_modules__[moduleId] is not a function] {
+  digest: '1509515854'
+}
+ ⨯ Error: Could not find the module "F:\test\projectZen8lab\fe\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '2656501033'
+}
+[TypeError: __webpack_modules__[moduleId] is not a function]
+ ⨯ [TypeError: __webpack_modules__[moduleId] is not a function]
+ ⨯ [TypeError: __webpack_modules__[moduleId] is not a function] {
+  page: '/'
+}

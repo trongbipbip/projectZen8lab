@@ -1,0 +1,59 @@
+
+> football-booking-fe@0.1.0 dev
+> next dev --port 3001
+
+   ▲ Next.js 15.5.18
+   - Local:        http://localhost:3001
+   - Network:      http://172.21.144.1:3001
+
+ ✓ Starting...
+ ✓ Ready in 1730ms
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 1054ms (603 modules)
+ GET /dashboard 200 in 1348ms
+ ✓ Compiled in 118ms (225 modules)
+ ✓ Compiled in 43ms (225 modules)
+ ✓ Compiled in 71ms (225 modules)
+ ✓ Compiled in 51ms (225 modules)
+ ✓ Compiled in 168ms (239 modules)
+ ✓ Compiled in 70ms (225 modules)
+ ✓ Compiled in 41ms (225 modules)
+ ✓ Compiled in 50ms (225 modules)
+ ✓ Compiled in 78ms (239 modules)
+ ✓ Compiled in 66ms (239 modules)
+ ✓ Compiled in 61ms (209 modules)
+ ✓ Compiled in 38ms (209 modules)
+ ✓ Compiled in 65ms (209 modules)
+ ✓ Compiled in 36ms (209 modules)
+ ✓ Compiled in 30ms (209 modules)
+ ✓ Compiled in 42ms (209 modules)
+ ✓ Compiled in 33ms (209 modules)
+ ✓ Compiled in 30ms (209 modules)
+ ✓ Compiled in 33ms (209 modules)
+ ✓ Compiled in 32ms (209 modules)
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 541ms (605 modules)
+ GET /dashboard 200 in 751ms
+ ✓ Compiled in 21ms
+ ✓ Compiled in 101ms (226 modules)
+ ✓ Compiled in 99ms (240 modules)
+ ✓ Compiled in 89ms (226 modules)
+ ✓ Compiled in 108ms (240 modules)
+ ✓ Compiled in 109ms (226 modules)
+ ✓ Compiled in 40ms (226 modules)
+ ✓ Compiled in 50ms (226 modules)
+ ✓ Compiled in 157ms (226 modules)
+ ✓ Compiled in 93ms (226 modules)
+ ✓ Compiled in 59ms (226 modules)
+ ✓ Compiled in 204ms (226 modules)
+ ✓ Compiled / in 208ms (546 modules)
+ GET / 307 in 426ms
+ ✓ Compiled /dashboard in 246ms (377 modules)
+ GET /dashboard 200 in 438ms
+ ✓ Compiled in 138ms (227 modules)
+ ✓ Compiled in 72ms (241 modules)
+ ✓ Compiled in 53ms (213 modules)
+ ✓ Compiled / in 91ms (319 modules)
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 774ms (879 modules)
+ GET / 500 in 2764ms
